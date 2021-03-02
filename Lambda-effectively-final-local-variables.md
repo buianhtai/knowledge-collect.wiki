@@ -132,3 +132,4 @@ In general, these kinds of workarounds are error-prone and can produce unpredict
 Freestar
 In this article, we've explained why lambda expressions can only use final or effectively final local variables. As we've seen, this restriction comes from the different nature of these variables and how Java stores them in memory. We've also shown the dangers of using a common workaround.
 
+[Why Do Local Variables Used in Lambdas Have to Be Final or Effectively Final?](https://www.baeldung.com/java-lambda-effectively-final-local-variables)
