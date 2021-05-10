@@ -5,7 +5,7 @@ https://github.com/benas/spring-batch-lab/tree/main/diagrams
 https://cassiomolin.com/2016/09/09/which-http-status-codes-are-cacheable/
 
 
-`Suffixing a class name with DTO or Dto is not really meaningful and doesn’t tell much about the class itself. Try to give names that describe the purpose of your classes. Here are a few name suggestions you could use:
+```Suffixing a class name with DTO or Dto is not really meaningful and doesn’t tell much about the class itself. Try to give names that describe the purpose of your classes. Here are a few name suggestions you could use:
 
 SomeSortOfCommand
 SomeSortOfConfiguration
@@ -34,4 +34,4 @@ SomeSortOfRow
 SomeSortOfSettings
 SomeSortOfSpecification
 SomeSortOfStatus
-SomeSortOfSummary`
+SomeSortOfSummary```
